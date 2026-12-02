@@ -7,10 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		8B20A5F16BB7463383810041 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 8B20A5F16BB7463383810043 /* SceneDelegate.m */; };
+		8B20A5F16BB7463383810042 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B20A5F16BB7463383810044 /* SceneDelegate.swift */; };
 		4DC0584E232F7C16008D5C7E /* AdSupport.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4DC0584D232F7C16008D5C7E /* AdSupport.framework */; };
-		4DCD115D22927F790091D129 /* SensorsAnalyticsSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CB30C2622284229F0004061D /* SensorsAnalyticsSDK.framework */; };
-		4DCD115E22927F790091D129 /* SensorsAnalyticsSDK.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = CB30C2622284229F0004061D /* SensorsAnalyticsSDK.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		88EA2E85250F613C00B0FFB8 /* SensorsAnalyticsSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 88EA2E84250F613C00B0FFB8 /* SensorsAnalyticsSDK.framework */; };
 		97D0853F0CA14C0E65AD735A /* Pods_SensorsDataSwift.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D8D01314082CECB34A9486FD /* Pods_SensorsDataSwift.framework */; };
 		CB30C204228414420004061D /* TestViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = CB30C1D8228414420004061D /* TestViewController.m */; };
 		CB30C205228414420004061D /* JSCallOCViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = CB30C1D9228414420004061D /* JSCallOCViewController.m */; };
@@ -72,23 +71,13 @@
 			name = "Embed App Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		CB30C267228422A70004061D /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-				4DCD115E22927F790091D129 /* SensorsAnalyticsSDK.framework in Embed Frameworks */,
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		8B20A5F16BB7463383810043 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		8B20A5F16BB7463383810044 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		1751D4FFC2B64919B99A8292 /* Pods-SensorsData.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SensorsData.release.xcconfig"; path = "Target Support Files/Pods-SensorsData/Pods-SensorsData.release.xcconfig"; sourceTree = "<group>"; };
 		4DC0584D232F7C16008D5C7E /* AdSupport.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AdSupport.framework; path = System/Library/Frameworks/AdSupport.framework; sourceTree = SDKROOT; };
-		88EA2E84250F613C00B0FFB8 /* SensorsAnalyticsSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = SensorsAnalyticsSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		8E172465930ACEB84D8C9FB5 /* Pods-SensorsData.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SensorsData.debug.xcconfig"; path = "Target Support Files/Pods-SensorsData/Pods-SensorsData.debug.xcconfig"; sourceTree = "<group>"; };
 		98C31C460DABE6A96CA1D6B7 /* Pods-SensorsDataSwift.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SensorsDataSwift.release.xcconfig"; path = "Target Support Files/Pods-SensorsDataSwift/Pods-SensorsDataSwift.release.xcconfig"; sourceTree = "<group>"; };
 		9CA124F7EC44A49C5212FC8F /* Pods-SensorsDataSwift.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SensorsDataSwift.debug.xcconfig"; path = "Target Support Files/Pods-SensorsDataSwift/Pods-SensorsDataSwift.debug.xcconfig"; sourceTree = "<group>"; };
@@ -117,7 +106,6 @@
 		CB30C1E9228414420004061D /* TestViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TestViewController.h; sourceTree = "<group>"; };
 		CB30C1EB228414420004061D /* JSCallOC.html */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.html; path = JSCallOC.html; sourceTree = "<group>"; };
 		CB30C1EC228414420004061D /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
-		CB30C1ED228414420004061D /* SensorsData.entitlements */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.entitlements; path = SensorsData.entitlements; sourceTree = "<group>"; };
 		CB30C1EE228414420004061D /* AppDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
 		CB30C1EF228414420004061D /* ic_test.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ic_test.png; sourceTree = "<group>"; };
 		CB30C1F0228414420004061D /* TestCollectionViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TestCollectionViewController.h; sourceTree = "<group>"; };
@@ -126,7 +114,6 @@
 		CB30C1F3228414420004061D /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		CB30C1F4228414420004061D /* ViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
 		CB30C2212284165A0004061D /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
-		CB30C223228416640004061D /* SensorsAnalyticsSDK.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SensorsAnalyticsSDK.framework; path = "../../../../Library/Developer/Xcode/DerivedData/SensorsAnalyticsSDK-hhqmjeoyzfdasagvypdnnkywlofx/Build/Products/Debug-iphoneos/SensorsAnalyticsSDK.framework"; sourceTree = "<group>"; };
 		CB30C248228421E80004061D /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
 		CB30C24A228421F60004061D /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
 		CB30C24C228422090004061D /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
@@ -140,17 +127,10 @@
 		CB30C25C228422730004061D /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
 		CB30C25E2284227C0004061D /* libz.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libz.tbd; path = usr/lib/libz.tbd; sourceTree = SDKROOT; };
 		CB30C260228422830004061D /* libsqlite3.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsqlite3.tbd; path = usr/lib/libsqlite3.tbd; sourceTree = SDKROOT; };
-		CB30C2622284229F0004061D /* SensorsAnalyticsSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = SensorsAnalyticsSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		CB30C268228422B40004061D /* SafariServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SafariServices.framework; path = System/Library/Frameworks/SafariServices.framework; sourceTree = SDKROOT; };
-		CB30C285228424430004061D /* SensorsAnalyticsSDK.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SensorsAnalyticsSDK.framework; path = "../../../../Library/Developer/Xcode/DerivedData/SensorsAnalyticsSDK-hhqmjeoyzfdasagvypdnnkywlofx/Build/Products/Debug-iphoneos/SensorsAnalyticsSDK.framework"; sourceTree = "<group>"; };
-		CB30C32D2284402F0004061D /* SensorsAnalyticsSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = SensorsAnalyticsSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		CB6EBB2522855F0C003CFBA8 /* SensorsAnalyticsExtension.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = SensorsAnalyticsExtension.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		CB6EBB5622857145003CFBA8 /* SensorsAnalyticsSDK.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SensorsAnalyticsSDK.framework; path = "../../../../Library/Developer/Xcode/DerivedData/SensorsAnalyticsSDK-fmwsimfdiqmlilcpdnjdwbygrppo/Build/Products/Debug-iphoneos/SensorsAnalyticsSDK.framework"; sourceTree = "<group>"; };
-		CB6EBB5722857145003CFBA8 /* SensorsAnalyticsSDK.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SensorsAnalyticsSDK.framework; path = "../../../../Library/Developer/Xcode/DerivedData/SensorsAnalyticsSDK-fmwsimfdiqmlilcpdnjdwbygrppo/Build/Products/Debug-iphoneos/SensorsAnalyticsSDK.framework"; sourceTree = "<group>"; };
-		CB6EBB5822857161003CFBA8 /* SensorsAnalyticsSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = SensorsAnalyticsSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		D0CE9866D13D839510B863D0 /* Pods_SensorsData.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SensorsData.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		D8D01314082CECB34A9486FD /* Pods_SensorsDataSwift.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SensorsDataSwift.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		F21F106928337E23003B3C6E /* SensorsAnalyticsSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = SensorsAnalyticsSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -161,7 +141,6 @@
 				4DC0584E232F7C16008D5C7E /* AdSupport.framework in Frameworks */,
 				CB30C261228422830004061D /* libsqlite3.tbd in Frameworks */,
 				CB30C25F2284227C0004061D /* libz.tbd in Frameworks */,
-				88EA2E85250F613C00B0FFB8 /* SensorsAnalyticsSDK.framework in Frameworks */,
 				CB30C25D228422730004061D /* UIKit.framework in Frameworks */,
 				FCA9E9AF2502399600837A31 /* CoreGraphics.framework in Frameworks */,
 				CB30C25B2284226D0004061D /* SystemConfiguration.framework in Frameworks */,
@@ -182,7 +161,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				4DCD115D22927F790091D129 /* SensorsAnalyticsSDK.framework in Frameworks */,
 				CB30C26B2284230F0004061D /* libz.tbd in Frameworks */,
 				CB30C26A228423080004061D /* WebKit.framework in Frameworks */,
 				CB30C269228422B40004061D /* SafariServices.framework in Frameworks */,
@@ -228,6 +206,7 @@
 			isa = PBXGroup;
 			children = (
 				CB30C1D5228414420004061D /* AppDelegate.swift */,
+				8B20A5F16BB7463383810044 /* SceneDelegate.swift */,
 				CB30C1CE228414420004061D /* ViewController.swift */,
 				CB30C1D2228414420004061D /* Main.storyboard */,
 				CB30C1CF228414420004061D /* Assets.xcassets */,
@@ -242,6 +221,7 @@
 			children = (
 				CB30C1DB228414420004061D /* AppDelegate.h */,
 				CB30C1EE228414420004061D /* AppDelegate.m */,
+				8B20A5F16BB7463383810043 /* SceneDelegate.m */,
 				CB30C1F4228414420004061D /* ViewController.h */,
 				CB30C1DF228414420004061D /* ViewController.m */,
 				CB30C1F2228414420004061D /* DemoController.h */,
@@ -267,7 +247,6 @@
 			children = (
 				CB30C1EC228414420004061D /* Images.xcassets */,
 				CB30C1E1228414420004061D /* LaunchScreen.xib */,
-				CB30C1ED228414420004061D /* SensorsData.entitlements */,
 				CB30C1DC228414420004061D /* test2.html */,
 				CB30C1EF228414420004061D /* ic_test.png */,
 				CB30C1EB228414420004061D /* JSCallOC.html */,
@@ -280,17 +259,9 @@
 		CB30C2202284165A0004061D /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				F21F106928337E23003B3C6E /* SensorsAnalyticsSDK.framework */,
-				88EA2E84250F613C00B0FFB8 /* SensorsAnalyticsSDK.framework */,
 				4DC0584D232F7C16008D5C7E /* AdSupport.framework */,
-				CB6EBB5822857161003CFBA8 /* SensorsAnalyticsSDK.framework */,
-				CB6EBB5722857145003CFBA8 /* SensorsAnalyticsSDK.framework */,
-				CB6EBB5622857145003CFBA8 /* SensorsAnalyticsSDK.framework */,
 				CB6EBB2522855F0C003CFBA8 /* SensorsAnalyticsExtension.framework */,
-				CB30C32D2284402F0004061D /* SensorsAnalyticsSDK.framework */,
-				CB30C285228424430004061D /* SensorsAnalyticsSDK.framework */,
 				CB30C268228422B40004061D /* SafariServices.framework */,
-				CB30C2622284229F0004061D /* SensorsAnalyticsSDK.framework */,
 				CB30C260228422830004061D /* libsqlite3.tbd */,
 				CB30C25E2284227C0004061D /* libz.tbd */,
 				CB30C25C228422730004061D /* UIKit.framework */,
@@ -304,7 +275,6 @@
 				CB30C24C228422090004061D /* CoreGraphics.framework */,
 				CB30C24A228421F60004061D /* QuartzCore.framework */,
 				CB30C248228421E80004061D /* Foundation.framework */,
-				CB30C223228416640004061D /* SensorsAnalyticsSDK.framework */,
 				CB30C2212284165A0004061D /* WebKit.framework */,
 				D0CE9866D13D839510B863D0 /* Pods_SensorsData.framework */,
 				D8D01314082CECB34A9486FD /* Pods_SensorsDataSwift.framework */,
@@ -345,7 +315,6 @@
 				CB30C1882284140E0004061D /* Sources */,
 				CB30C1892284140E0004061D /* Frameworks */,
 				CB30C18A2284140E0004061D /* Resources */,
-				CB30C267228422A70004061D /* Embed Frameworks */,
 				DD99097D4DE92B2EE80885C8 /* [CP] Embed Pods Frameworks */,
 				3635E131DDAE078BB38D4F51 /* [CP] Copy Pods Resources */,
 			);
@@ -371,11 +340,6 @@
 				TargetAttributes = {
 					CB30C15B228413B20004061D = {
 						CreatedOnToolsVersion = 10.2.1;
-						SystemCapabilities = {
-							com.apple.ApplicationGroups.iOS = {
-								enabled = 1;
-							};
-						};
 					};
 					CB30C18B2284140E0004061D = {
 						CreatedOnToolsVersion = 10.2.1;
@@ -435,9 +399,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-SensorsDataSwift/Pods-SensorsDataSwift-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-SensorsDataSwift/Pods-SensorsDataSwift-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -496,9 +464,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-SensorsData/Pods-SensorsData-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-SensorsData/Pods-SensorsData-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -513,9 +485,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-SensorsDataSwift/Pods-SensorsDataSwift-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-SensorsDataSwift/Pods-SensorsDataSwift-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -530,9 +506,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-SensorsData/Pods-SensorsData-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-SensorsData/Pods-SensorsData-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -554,6 +534,7 @@
 				CB30C20C228414420004061D /* TestTableViewController.m in Sources */,
 				CB30C207228414420004061D /* TestCollectionViewController.m in Sources */,
 				CB30C212228414420004061D /* AppDelegate.m in Sources */,
+				8B20A5F16BB7463383810041 /* SceneDelegate.m in Sources */,
 				CB30C204228414420004061D /* TestViewController.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -563,6 +544,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				CB30C219228414940004061D /* AppDelegate.swift in Sources */,
+				8B20A5F16BB7463383810042 /* SceneDelegate.swift in Sources */,
 				CB30C21A228414940004061D /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -637,7 +619,6 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -656,7 +637,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -696,7 +677,6 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
@@ -709,7 +689,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -723,12 +703,11 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
-				CODE_SIGN_ENTITLEMENTS = SensorsData/SensorsData.entitlements;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 75FYWDWHL5;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 75FYWDWHL5;
 				INFOPLIST_FILE = "$(SRCROOT)/SensorsData/Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -736,6 +715,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = cn.sensorsdata.SensorsData;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = Dev_All_Sensorsdata;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -746,12 +726,11 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
-				CODE_SIGN_ENTITLEMENTS = SensorsData/SensorsData.entitlements;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 75FYWDWHL5;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 75FYWDWHL5;
 				INFOPLIST_FILE = "$(SRCROOT)/SensorsData/Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -759,6 +738,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = cn.sensorsdata.SensorsData;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = Dev_All_Sensorsdata;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
@@ -770,9 +750,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = "LaunchImage-2";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 75FYWDWHL5;
 				INFOPLIST_FILE = SensorsDataSwift/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -793,9 +771,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = "LaunchImage-2";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 75FYWDWHL5;
 				INFOPLIST_FILE = SensorsDataSwift/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

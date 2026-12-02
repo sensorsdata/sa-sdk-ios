@@ -14,20 +14,6 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "CB30BD5322840CA40004061D"
-               BuildableName = "SensorsAnalyticsSDK.framework"
-               BlueprintName = "SensorsAnalyticsSDK"
-               ReferencedContainer = "container:../SensorsAnalyticsSDK.xcodeproj">
-            </BuildableReference>
-         </BuildActionEntry>
-         <BuildActionEntry
-            buildForTesting = "YES"
-            buildForRunning = "YES"
-            buildForProfiling = "YES"
-            buildForArchiving = "YES"
-            buildForAnalyzing = "YES">
-            <BuildableReference
-               BuildableIdentifier = "primary"
                BlueprintIdentifier = "CB30C15B228413B20004061D"
                BuildableName = "SensorsData.app"
                BlueprintName = "SensorsData"
